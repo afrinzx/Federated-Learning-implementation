@@ -27,7 +27,7 @@ X = swarm_behaviour.data.features
 y = swarm_behaviour.data.targets
 
 
-data_path = '/home/rahim/exp/FL/swarm_aligned'
+data_path = 'E:/DP/Models/Federated-Learning-implementation/swarm_aligned'
 
 #apply our function
 data_list, label_list = load(data_path)
