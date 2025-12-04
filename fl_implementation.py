@@ -21,13 +21,10 @@ from tensorflow.keras import backend as K
 
 from fl_implementation_utils import *
 
-from ucimlrepo import fetch_ucirepo
-swarm_behaviour = fetch_ucirepo(id=524)
-X = swarm_behaviour.data.features
-y = swarm_behaviour.data.targets
+import kagglehub
 
-
-data_path = 'E:/DP/Models/Federated-Learning-implementation/swarm_aligned'
+data_path = kagglehub.dataset_download("deepcontractor/swarm-behaviour-classification")
+print("Path to dataset files:", data_path)
 
 #apply our function
 data_list, label_list = load(data_path)
